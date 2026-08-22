@@ -1,0 +1,13 @@
+This mod reuses and adapts source code from the "In-Game Account Switcher" /
+"Account-Switcher-with-Cookies" projects.
+
+    In-Game Account Switcher
+    Copyright (C) 2015-2022 The_Fireplace
+    Copyright (C) 2021-2026 VidTu
+
+Because it is a derivative work of that code, this project is distributed under
+the same license: the GNU Lesser General Public License, version 3 or (at your
+option) any later version (LGPL-3.0-or-later).
+
+You should have received a copy of the GNU Lesser General Public License along
+with this program. If not, see <https://www.gnu.org/licenses/>.

@@ -1,0 +1,20 @@
+# Cookie Login - example cookies.txt
+#
+# Put a file named "cookies.txt" in your Minecraft game folder (the same folder
+# that contains "options.txt", "saves", "mods", etc). On the next launch this
+# mod logs into that account automatically.
+#
+# Use ONE of the three supported formats below (delete the others):
+#
+# ---- 1) Netscape cookie export (from a browser cookie-export extension) ----
+# Must include the login.live.com __Host-MSAAUTHP or __Host-MSAAUTH cookie.
+# Tab-separated, e.g.:
+# .login.live.com	TRUE	/	TRUE	0	__Host-MSAAUTHP	<value>
+#
+# ---- 2) A cookie header string (paste from browser dev tools) ----
+# Semicolon separated on one line, e.g.:
+# __Host-MSAAUTHP=<value>; other=value; ...
+#
+# ---- 3) A Localts / MSA refresh token ----
+# A single line beginning with M.C..., optionally "username:M.C..."
+# M.C...your_refresh_token...

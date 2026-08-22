@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "cookielogin",
+  "version": "${version}",
+  "name": "Cookie Login",
+  "description": "Automatically logs into Minecraft on startup using a cookies.txt placed in the game folder.",
+  "authors": [
+    "ru-dash"
+  ],
+  "license": "LGPL-3.0-or-later",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.cookielogin.CookieLoginMod"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "cookielogin.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-screen-api-v1": "*"
+  }
+}
