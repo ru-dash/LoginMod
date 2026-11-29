@@ -4,3 +4,6 @@ run/
 *.class
 .idea/
 *.iml
+
+# Account session data - never commit
+cookies.txt
